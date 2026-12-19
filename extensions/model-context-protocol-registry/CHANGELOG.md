@@ -1,5 +1,9 @@
 # Model Context Protocol Registry Changelog
 
+## [Add ListMitten MCP Server] - {PR_MERGE_DATE}
+
+- Add ListMitten to the official registry: the hosted MCP server at https://listmitten.com/mcp.
+
 ## [Add LinkBunny Placement Checker MCP Server] - 2026-12-19
 
 - Add LinkBunny Placement Checker to the official registry: check whether a published page links to the URL you expect, with the anchor text, rel values, nofollow, status and redirects, and the page's declared canonical. One read-only tool. Hosted Streamable HTTP server at https://mcp.getlinkbunny.com/mcp without credentials, a direct HTTP connection in Raycast and an `mcp-remote` fallback for other clients.
